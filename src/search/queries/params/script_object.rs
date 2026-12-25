@@ -11,7 +11,7 @@ use crate::{util::*, Map};
 use serde::{Serialize, Serializer};
 
 /// Wherever scripting is supported in the Elasticsearch APIs, the syntax follows the same pattern;
-/// you specify the language of your script, provide the script logic (or source, and add parameters
+/// you specify the language of your script, provide the script logic (or source), and add parameters
 /// that are passed into the script.
 ///
 /// <https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-scripting-using.html>

@@ -21,7 +21,7 @@ pub enum UnifiedBoundaryScanner {
 }
 
 /// Specifies how to break the highlighted fragments. Defaults to
-/// [`sentence`](FvhBoundaryScanner::Chars).
+/// [`chars`](FvhBoundaryScanner::Chars).
 #[derive(Debug, Clone, PartialEq, Eq, PartialOrd, Ord)]
 pub enum FvhBoundaryScanner {
     /// Use the characters specified by `boundary_chars` as highlighting boundaries. The
